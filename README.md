@@ -30,4 +30,4 @@ Entrer les deux nombres demandés.
 6. Auteur
 Nom : DARLY--OUMBA
 Prénom : Fleur
-Classe : 2A 
+Classe : 2A
